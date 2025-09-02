@@ -1,0 +1,554 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-header: #024bab;
+    --color-header-chat: #189bf3;
+    --color-white: #fff;
+    --color-lightblue: #0091e6;
+    --color-green: #14aa14;
+    --font-montserrat: "montserrat";
+    --font-bebas-neue: "bebas neue";
+}
+
+/* ---------------------------------------------------------------- */
+
+/* el cuerpo general de la página */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+    
+/* estilos del header(cabezera de la página web) */
+.header-page {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    z-index: 20;
+    align-items: center;
+    background: var(--color-header);
+}
+
+/* ---------------------------------------------------------------- */
+
+/* estilos del logo del header */
+.figure-header {
+    margin-left: 15px;
+}
+
+/* imagen de logo */
+.img-header {
+    width: 150px;
+}
+
+.header-container-a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* estilos del boton del chat en el header */
+.chat-header { 
+    padding: 10px;
+    background: transparent;
+    border-radius: 8px;
+    border: var(--color-white) 1px solid;
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.p-chat-header {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-montserrat);
+    font-weight: 500;
+    gap: 10px;
+}
+
+/* estilo al boton de Ir a Megaconstructores */
+.a-header {
+    color: var(--color-white);
+    background: var(--color-lightblue);
+    padding: 10px;
+    border-radius: 8px;
+    margin-right: 15px;
+    font-family: var(--font-montserrat);
+    font-weight: 500;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.a-header p {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+hr {
+    width: 100%;
+    height: 4px;
+    background: rgba(187, 187, 187, 0.911);
+    border-radius: 50%;
+    border: none;
+}
+
+/* ---------------------------------------------------------------- */
+
+/* estilos de los h3 en general */
+h3 {
+    font-family: var(--font-bebas-neue);
+    text-transform: uppercase;
+    font-size: 28px;
+    color: var(--color-header);
+}
+
+img{
+    user-select: none;
+}
+
+/* estilos de las imagenes de las secciones en general */
+.img-section {
+    box-shadow: 0 4px 8px 1px rgba(0, 0, 0, 0.096);
+    transition: .3s;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* estilos de las imagenes de las secciones en general cuando pasa el cursor encima */
+.img-section:hover {
+    transform: translate(10px, -10px);
+}
+
+/* ------------------------------------------------------------------------ */
+
+/* contenido de la página web */
+.container-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    margin-top: 30px;
+    width: 80%;
+    padding-bottom: 40px;
+}
+
+@media (min-width: 300px) {
+    .container-page {
+        width: 90%;
+    }
+}
+
+@media (min-width: 1100px) {
+    .container-page {
+        width: 95%;
+    }
+}
+
+/* Estilos de las secciones */
+.sections {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 3px 1px rgba(0, 0, 0, 0.096);
+    padding: 10px 10px;
+}
+
+@media (min-width: 900px) {
+    .container-page {
+        flex-direction: row;
+        margin: 0 40px;
+        margin-top: 30px;
+    }
+    .sections {
+        width: 60%;
+        padding: 10px 50px;   
+    }
+}
+
+/*  */
+.p-section {
+    font-family: var(--font-montserrat);
+    font-size: 18px;
+}
+
+.img-section {
+    width: 100%;
+}
+
+@media (min-width: 500px) {
+    .img-section {
+        width: 80%;
+    }
+}
+@media (min-width: 900px) {
+    section {
+        width: 90%;
+    }
+}
+
+/*  */
+
+/* section one */
+
+.p-section-one {
+    font-family: var(--font-montserrat);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.p-section-one span {
+    font-weight: 400;
+}
+
+/* ********************************* */
+
+.container-ads {
+    display: none;
+    flex-direction: column;
+    justify-content: start;
+    height: calc(100vh - 130px);
+    position: fixed;
+    right: 40px;
+    gap: 2px;
+    /* background: #000; */
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.lbl-ads {
+    font-family: var(--font-montserrat);
+    text-align: center;
+}
+
+@media (min-width: 900px) {
+    .container-ads {
+        display: flex;
+        width: 250px;
+    }
+}
+
+@media (min-width: 1000px) {
+    .container-ads {
+        display: flex;
+        width: 300px;
+    }
+}
+
+@media (min-width: 1100px) {
+    .container-ads {
+        width: 400px;
+    }
+}
+
+.container-ads img {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+/* --------------------------- */
+.container-img {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    background: #000000b7;
+    backdrop-filter: blur(2px);
+    top: 0;
+    z-index: 20;
+}
+
+.container-img.active {
+    display: flex;
+}
+
+/* estilos del xmark */
+.xmark {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    width: 50px;
+    cursor: pointer;
+}
+
+.img-container {
+    width: 90%;
+    height: auto;
+}
+
+@media (min-width: 900px) {
+    .xmark {
+        position: fixed;
+        top: 80px;
+        right: 50px;
+        width: 50px;
+        cursor: pointer;
+    }
+
+    .img-container {
+        width: 90%;
+        height: auto;
+    }
+
+    .img-container {
+        width: 50%;
+    }
+}
+
+/* estilos del boton */
+.btn-arrow-up {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--color-green);
+    position: fixed;
+    bottom: 30px;
+    border: none;
+    cursor: pointer;
+    right: 40px;
+    z-index: 10;
+    animation: animate-a-up .6s infinite linear;
+}
+
+.btn-arrow-up:hover {
+    animation: none;
+    box-shadow: 0 0 4px 5px rgba(17, 224, 17, 0.281);
+
+}
+
+@keyframes animate-a-up {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 4px 5px rgba(17, 224, 17, 0.281);
+    }
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 8px 10px rgba(17, 224, 17, 0.281);
+
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 4px 5px rgba(17, 224, 17, 0.281);
+
+    }
+}
+
+.btn-arrow-up .img-array-up {
+    width: 35px;
+    z-index: 1;
+}
+
+/* estilos del chat */
+.container-chat {
+    display: none;
+    width: 450px;
+    height: 550px;
+    border-radius: 10px;
+    background: var(--color-white);
+    /* border: 1px black solid; */
+    box-shadow: 0 2px 4px 2px rgba(0, 0, 0, 0.096);
+    position: fixed;
+    top: 100px;
+    overflow: hidden;
+    right: 50px;
+}
+
+.container-chat.active {
+    display: flex;
+    flex-direction: column;
+}
+
+.xmark-chat {
+    width: 20px;
+    cursor: pointer;
+}
+
+/* header del chat */
+.header-chat {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    width: 100%;
+    min-height: 35px;
+    background: var(--color-header-chat);
+    box-shadow: 0 0 4px rgb(36, 123, 204);
+}
+
+@media (max-width: 300px) {
+    .header-chat {
+        height: 55px;
+    }
+}
+
+.content-logo-title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* */
+.chat-logo-header {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+/* titulo del chat */
+.title-chat {
+    font-family: var(--font-montserrat);
+    color: var(--color-white);
+    padding: 5px 0;
+
+}
+
+.section-chat {
+    width: 100%;
+}
+
+.form {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    justify-content: space-around;
+    align-items: center;
+    background: #fafafa;
+}
+
+
+.btn-chat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 30px;
+    position: relative;
+    border: none;
+    cursor: pointer;
+    background: #c5c5c5;
+    border-radius: 8px;
+}
+
+
+.chat-send {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    position: absolute;
+    transform: rotate(45deg);
+    top: 5px;
+    left: 7px;
+}
+
+.form {
+    width: 100%;
+}
+
+.text-chat {
+    width: 80%;
+    height: 30px;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: var(--font-montserrat);
+}
+
+.lbl-chat {
+    font-family: var(--font-montserrat);
+    font-size: 10px;
+    color: gray;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.container-message-chat {
+    width: 100%;
+    overflow: scroll;
+    overflow-x: hidden;
+    min-height: 420px;
+    scroll-behavior: smooth;
+    margin-bottom: 50px;
+}
+
+@media (max-height: 700px) {
+    .container-chat {
+        height: 70%;
+    }
+}
+
+@media (max-width: 550px) {
+    .container-chat {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        justify-content: center;
+        width: 85%;
+        right: 20px;
+    }
+}
+
+.c-chat {
+    display: flex;
+    min-width: 50px;
+    height: auto;
+}
+.c-chat.you {
+    justify-content: end;
+    align-items: end;
+}
+
+.p-chat {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: max-content;
+    max-width: 70%;
+    line-height: 20px;
+    font-family: var(--font-montserrat);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 14px;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.p-chat.bot {
+    background: #e9e9e9b7;
+    top: 20px;
+}
+
+.p-chat.you {
+    display: flex;
+    background: #188be9;
+    color: var(--color-white);
+}
