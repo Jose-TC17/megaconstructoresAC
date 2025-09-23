@@ -505,17 +505,6 @@ img{
     }
 }
 
-@media (max-width: 550px) {
-    .container-chat {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        justify-content: center;
-        width: 85%;
-        right: 20px;
-    }
-}
-
 .c-chat {
     display: flex;
     min-width: 50px;
@@ -551,4 +540,21 @@ img{
     display: flex;
     background: #188be9;
     color: var(--color-white);
+}
+
+/* estilos del boton de whatsapp */
+.btn-WhatsApp {
+    padding: 15px 25px;
+    font-weight: 600;
+    background: #25a50c;
+    border: none;
+    border-radius: 10px;
+    color: var(--color-white);
+    margin-top: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-WhatsApp:hover {
+    background: #22b105;
 }

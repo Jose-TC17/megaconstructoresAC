@@ -74,3 +74,11 @@ function aChat() {
 aChat();
 
 window.addEventListener("resize", aChat)
+
+
+// 
+const btnWhats = document.querySelector(".btn-WhatsApp");
+
+btnWhats.addEventListener("click", ()=> {
+    window.location.href = "https://api.whatsapp.com/send?phone=+51946694407&text=Hola Dios te bendiga, vengo de la página Megaconstructores"
+})
