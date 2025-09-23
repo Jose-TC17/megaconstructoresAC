@@ -505,6 +505,16 @@ img{
     margin-bottom: 50px;
 }
 
+@media (max-width: 550px) {
+    .container-chat {
+        flex-direction: column;
+        justify-content: center;
+        justify-content: center;
+        width: 85%;
+        right: 20px;
+    }
+}
+
 @media (max-height: 700px) {
     .container-chat {
         height: 70%;
