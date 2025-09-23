@@ -158,6 +158,8 @@ const response = [
     <a target="_blank" href="https://api.whatsapp.com/send?phone=+51946694407&text=Hola Dios te bendiga, vengo de la página Megaconstructores, quiero realizar una compra por mayor...">+51 946 694 407</a>`,
     ],
   ],
+  ["Quiero visitar la tienda", [`Nos ubicamos por el (OV. Canta Callo con la Av. Sol de Naranjal) <a target="_blank" href="https://maps.app.goo.gl/iCgSPPtrxvP4nD5Q6">https://maps.app.goo.gl/iCgSPPtrxvP4nD5Q6</a>`,]],
+  ["Quiero visitar su tienda", [`Nos ubicamos por el (OV. Canta Callo con la Av. Sol de Naranjal) <a target="_blank" href="https://maps.app.goo.gl/iCgSPPtrxvP4nD5Q6">https://maps.app.goo.gl/iCgSPPtrxvP4nD5Q6</a>`,]],
   [
     "Donde queda la tienda",
     [
