@@ -105,7 +105,7 @@ const response = [
     [
       `Perfecto estimado aquí tenemos una series de pasos para poder comprar... `,
       `<img src="../img/img11.png" alt="img" /> <br>
-      <a target="_blank" href='https://megaconstructoresAC.netlify.app'>https://megaconstructoresAC.netlify.app</a>`,
+      <a target="_blank" href='megaconstructores-ac.netlify.app'>megaconstructores-ac.netlify.app</a>`,
       `O si ya tienes conocimiento de como realizar una compra, el link de la página es 
     <a target="_blank" href='https://megaconstructores.pe'>https://megaconstructores.pe</a>`,
     ],
@@ -115,7 +115,7 @@ const response = [
     [
       `Perfecto estimado aquí tenemos una series de pasos para poder comprar... `,
       `<img src="../img/img11.png" alt="img" /> <br>
-      <a target="_blank" href='https://megaconstructoresAC.netlify.app'>https://megaconstructoresAC.netlify.app</a>`,
+      <a target="_blank" href='megaconstructores-ac.netlify.app'>megaconstructores-ac.netlify.app</a>`,
       `O si ya tienes conocimiento de como realizar una compra, el link de la página es 
     <a target="_blank" href='https://megaconstructores.pe'>https://megaconstructores.pe</a>`,
     ],
@@ -125,7 +125,7 @@ const response = [
     [
       `Perfecto estimado aquí tenemos una series de pasos para poder comprar... `,
       `<img src="../img/img11.png" alt="img" /> <br>
-      <a target="_blank" href='https://megaconstructoresAC.netlify.app'>https://megaconstructoresAC.netlify.app</a>`,
+      <a target="_blank" href='megaconstructores-ac.netlify.app'>megaconstructores-ac.netlify.app</a>`,
       `O si ya tienes conocimiento de como realizar una compra, el link de la página es 
     <a target="_blank" href='https://megaconstructores.pe'>https://megaconstructores.pe</a>`,
     ],
@@ -135,7 +135,7 @@ const response = [
     [
       `Perfecto estimado aquí tenemos una series de pasos para poder comprar... `,
       `<img src="../img/img11.png" alt="img" /> <br>
-      <a target="_blank" href='https://megaconstructoresAC.netlify.app'>https://megaconstructoresAC.netlify.app</a>`,
+      <a target="_blank" href='megaconstructores-ac.netlify.app'>megaconstructores-ac.netlify.app</a>`,
       `O si ya tienes conocimiento de como realizar una compra, el link de la página es 
     <a target="_blank" href='https://megaconstructores.pe'>https://megaconstructores.pe</a>`,
     ],
@@ -145,7 +145,7 @@ const response = [
     [
       `Perfecto estimado aquí tenemos una series de pasos para poder comprar... `,
       `<img src="../img/img11.png" alt="img" /> <br>
-      <a target="_blank" href='https://megaconstructoresAC.netlify.app'>https://megaconstructoresAC.netlify.app</a>`,
+      <a target="_blank" href='megaconstructores-ac.netlify.app'>megaconstructores-ac.netlify.app</a>`,
       `O si ya tienes conocimiento de como realizar una compra, el link de la página es 
     <a target="_blank" href='https://megaconstructores.pe'>https://megaconstructores.pe</a>`,
     ],
